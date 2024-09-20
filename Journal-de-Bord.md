@@ -22,7 +22,7 @@ Durant cette séance, nous nous sommes répartis les tâches de la partie 1 pour
 * Evan : canon et gestion de l'affichage (gestion des axes, ...)
 * Mathis : tests unitaires et projectiles
 
-Durant cette séance, nous n'avons pas rencontré de problème majeurs. Nous avons cependant discuté des conventions de code que nous allions adopté. Par rapport à cela, nous avons choisi de coder en anglais et de commenter notre code sous une forme compréhensible par Doxygen afin d'avoir la possibilité de générer une documentation propre rapidement par la suite si nous le voulons.
+Durant cette séance, nous n'avons pas rencontré de problème majeur. Nous avons cependant discuté des conventions de code que nous allions adopter. Par rapport à cela, nous avons choisi de coder en anglais et de commenter notre code sous une forme compréhensible par Doxygen afin d'avoir la possibilité de générer une documentation propre rapidement par la suite si nous le voulons.
 
 
 # 18/09/2024
@@ -31,7 +31,7 @@ Durant cette séance, nous n'avons pas rencontré de problème majeurs. Nous avo
 * **Temps passé :** de 14h à 17h
 * **Résumé :** Fix des bugs et fusion de nos codes
 
-Nous avons consacré cette séance à finir nos tâches si besoin et à corriger nos bugs. La principale difficulté rencontré a été de gérer l'orientation des axes de notre projet pour le placer à l'endroit voulu (en bas à geuche sur notre fenêtre).
+Nous avons consacré cette séance à finir nos tâches si besoin et à corriger nos bugs. La principale difficulté rencontrée a été de gérer l'orientation des axes de notre projet pour les placer à l'endroit voulu (en bas à gauche sur notre fenêtre).
 
 Nous avons également commencé a réaliser les fichiers à donner pour notre rendu.
 
@@ -46,10 +46,10 @@ La première chose que nous avons faite lors de cette séance a été de vérifi
 Ensuite, nous avons fusionné la fin de nos codes (les différentes particules), avant de nous charger de l'affichage des frames (le dernier point à traiter pour compléter notre projet).
 Enfin, nous avons complété notre journal de bord, qui retrace les difficultés que nous avons rencontrées ainsi que certains choix réalisés ; ainsi que notre ReadMe, afin d'y indiquer le fonctionnement de notre programme et sa bonne utilisation.
 
-Il nous reste quelques bugs à réglé (au niveau de la gestion de nos tests et de leurs présentation ainsi qu'au niveau du changement de projectile notamment). Nous nous sommes donc répartit les derniers ajustements avant de rendre notre projet.
+Il nous reste quelques bugs à régler (notamment au niveau de la gestion de nos tests et de leur présentation ainsi qu'au niveau du changement de projectile). Nous nous sommes donc répartis les derniers ajustements avant de rendre notre projet.
 
 # ??/09/2024
 
 * **Résumé :** Rendu de la phase 1
 
-Tout les derniers ajustements nécessaires, qui ont été réalisés individuellement, étant finis, nous avons rendu notre projet sur Moodle. Lors de notre prochaine séance, nous discuterons de la marche à suivre pour mener à bien la phase 2.
+Tous les derniers ajustements nécessaires, qui ont été réalisés individuellement, étant finis, nous avons rendu notre projet sur Moodle. Lors de notre prochaine séance, nous discuterons de la marche à suivre pour mener à bien la phase 2.
