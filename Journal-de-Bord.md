@@ -17,12 +17,12 @@ Durant cette séance, nous avons commencé le projet en créant une classe Vecto
 * **Résumé :** Séparation des tâches de la phase 1 et séance d'implémentation en équipe
 
 Durant cette séance, nous nous sommes répartis les tâches de la partie 1 pour augmenter notre efficacité. Voici notre répartition :
-* Lydie : vérification de la classe vecteurs et uniformisationn du code
-* Roméo : intégration
-* Evan : canon et gestion de l'affichage (axes, ...)
+* Lydie : vérification de la classe vecteurs et uniformisationn du code + début d'implémentation des classes Matrix3 et Matrix4 (pour la suite du projet)
+* Roméo : intégration, affichage des frames
+* Evan : canon et gestion de l'affichage (gestion des axes, ...)
 * Mathis : tests unitaires et projectiles
 
-Durant cette séance, nous n'avons pas rencontré de problème majeurs. Nous avons cependant discuté des conventions de code que nous allions adopté. Par rapport à cela, nous avons choisi de coder en anglais et de commenter notre code en utilisant Doxygen afin d'avoir la possibilité de générer une documentation propre rapidement par la suite.
+Durant cette séance, nous n'avons pas rencontré de problème majeurs. Nous avons cependant discuté des conventions de code que nous allions adopté. Par rapport à cela, nous avons choisi de coder en anglais et de commenter notre code sous une forme compréhensible par Doxygen afin d'avoir la possibilité de générer une documentation propre rapidement par la suite si nous le voulons.
 
 
 # 18/09/2024
@@ -40,11 +40,18 @@ Nous avons également commencé a réaliser les fichiers à donner pour notre re
 
 * **Où :** dans une salle avec un tableau blanc à la bibliothèque de l'UQAC
 * **Temps passé :** de 14h à 17h
-* **Résumé :** fin de la phase 1 + rendu
+* **Résumé :** fin de la phase 1
 
 Cette séance s'est déroulé en 2 grandes étapes :
 * Finir la phase 1
 * Rendre le projet
 
-Premièrement, nous avons fini les dernier attendus du rendu de la phase 1 (affichage des frames). Ensuite nous avons, en équipe, vérifier les tests (s'ils sont bien complet, ...) et vérifié la bonne uniformisation du notre code. Enfin, nous avons relu et mis en page notre ReadMe et notre journal de bord afin de vérifier que tout les points clés de notre développement ont été abordés.
+La première chose que nous avons fait lors de cette séance a été de vérifier l'uniformité de chaque code. Nous avons également passé en revu les tests afin de vérifier qu'il testait toutes les méthodes implémentées ainsi que leurs cas limite.
+Ensuite, nous avons fusionner la fin de nos code (les différentes particules), avant de nous charger de l'affichage des frames (le dernier point a traiter pour compléter notre projet).
+Enfin, nous avons complété notre journal de bord, qui retrace les difficultés que nous avons rencontré ainsi que certains choix réalisés; ainsi que notre ReadMe, afin d'y indiquer le fonctionnement de notre programme et sa bonne utilisation.
 
+# ??/09/2024
+
+* **Résumé :** Rendu de la phase 1
+
+Tout les derniers ajustements nécessaires, qui ont été réalisés individuellement, étant finis, nous avons rendu notre projet sur Moodle. Lors de notre prochaine séance, nous discuterons de la marche à suivre pour mener à bien la phase 2.
