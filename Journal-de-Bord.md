@@ -39,7 +39,7 @@ Nous avons également commencé a réaliser les fichiers à donner pour notre re
 # 20/09/2024
 
 * **Où :** dans une salle avec un tableau blanc à la bibliothèque de l'UQAC
-* **Temps passé :** de 14h à 17h
+* **Temps passé :** de 14h à 17h30
 * **Résumé :** fin de la phase 1 (quelques ajustements sont nécessaires)
 
 La première chose que nous avons faite lors de cette séance a été de vérifier l'uniformité de chaque code. Nous avons également passé en revue les tests afin de vérifier qu'il testait toutes les méthodes implémentées ainsi que leur cas limite.
