@@ -31,7 +31,7 @@ Durant cette séance, nous n'avons pas rencontré de problème majeurs. Nous avo
 **Temps passé :** de 14h à 17h
 **Résumé :** Fix des bugs et fusion de nos codes
 
-Nous avons consacré cette séance à finir nos tâches si besoin et à corriger nos bugs. La principale difficulté rencontré a été de gérer l'orientation des axes de notre projet pour le placer à l'endroit voulu (en bas à geuche sur notre fenêtre).
+Nous avons consacré cette séance à finir nos tâches si besoin et à corriger nos bugs. La principale difficulté rencontré a été de gérer l'orientation des axes de notre projet pour le placer à l'endroit voulu (en bas à gauche sur notre fenêtre).
 
 Nous avons également commencé a réaliser les fichiers à donner pour notre rendu.
 
