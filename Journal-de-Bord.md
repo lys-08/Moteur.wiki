@@ -31,7 +31,14 @@ Durant cette séance, nous n'avons pas rencontré de problème majeur. Nous avon
 * **Temps passé :** de 14h à 17h
 * **Résumé :** Fix des bugs et fusion de nos codes
 
-Nous avons consacré cette séance à finir nos tâches si besoin et à corriger nos bugs. La principale difficulté rencontrée a été de gérer l'orientation des axes de notre projet pour les placer à l'endroit voulu (en bas à gauche sur notre fenêtre).
+Nous avons consacré cette séance à finir nos tâches si besoin et à corriger nos bugs. 
+La plus grande difficulté de cette phase a été la gestion des axes.
+De base, les axes sont en mode ordinateur, donc l'origine est en haut à gauche avec l'axe Y vers le bas et X vers la droite. 
+Notre but était de mettre ce repère en bas à gauche de l'écran et l'axe Y vers le haut. Cela permet de placer facilement le rectangle sur l'écran qui agira comme canon et de le faire tourner en suivant l'angle de la souris.
+Nous n'avons pas réussi à faire cela pendant le temps de travail qu'on s'était donné, nous avons donc continué pendant la soirée.
+N'ayant pas beaucoup d'idée sûr ou allé chercher dans la documentation, nous avons décidé d'utiliser ChatGPT pour avoir des pistes de réflexion. 
+En croisant les informations, avec différents forums et la documentation d'open framework, nous avons enfin réussi à atteindre notre objectif.
+Pour cela nous avons du déplacer le repaire initial à l'aide de "ofTranslate" et le mettre en bas à gauche, puis utiliser "ofScale" qui nous a permis de mettre l'axe Y vers le haut, ensuite nous avons pris les bonnes coordonnées de la souris avec "ofGetMouseX" pour l'axe X et "ofGetHeight() - ofGetMouseY()" pour l'axe Y. Le tout a été mis entre les méthodes "ofPushMatrix" et "ofPopMatrix" pour pouvoir garder les transformations faite, sans oublier de faire les dessins entre ces deux méthodes aussi pour que les transformations est un impact sur eux aussi.
 
 Nous avons également commencé a réaliser les fichiers à donner pour notre rendu.
 
