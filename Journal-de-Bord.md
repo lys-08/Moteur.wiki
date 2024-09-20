@@ -3,11 +3,9 @@ Nous avons choisi de vous présenter ce journal sous forme de blocs dont chacun 
 
 # 11/09/2024
 
-**Où :** Séance de cours
-
-**Temps passé :** de 14h15 à 15h45
-
-**Résumé :** Implémentation des classes Vector3d et Particle et affichage des particules à l'écran
+* **Où :** Séance de cours
+* **Temps passé :** de 14h15 à 15h45
+* **Résumé :** Implémentation des classes Vector3d et Particle et affichage des particules à l'écran
 
 Durant cette séance, nous avons commencé le projet en créant une classe Vector3d et une classe Particule. Nous y avons implémenté toutes les surcharges d'opérateurs nécessaires ainsi que les constructeurs et autres méthodes demandées. Nous avons réalisé cette partie tous ensemble.
 
