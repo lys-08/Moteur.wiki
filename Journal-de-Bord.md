@@ -40,15 +40,13 @@ Nous avons également commencé a réaliser les fichiers à donner pour notre re
 
 * **Où :** dans une salle avec un tableau blanc à la bibliothèque de l'UQAC
 * **Temps passé :** de 14h à 17h
-* **Résumé :** fin de la phase 1
+* **Résumé :** fin de la phase 1 (quelques ajustements sont nécessaires)
 
-Cette séance s'est déroulé en 2 grandes étapes :
-* Finir la phase 1
-* Rendre le projet
+La première chose que nous avons faite lors de cette séance a été de vérifier l'uniformité de chaque code. Nous avons également passé en revue les tests afin de vérifier qu'il testait toutes les méthodes implémentées ainsi que leur cas limite.
+Ensuite, nous avons fusionné la fin de nos codes (les différentes particules), avant de nous charger de l'affichage des frames (le dernier point à traiter pour compléter notre projet).
+Enfin, nous avons complété notre journal de bord, qui retrace les difficultés que nous avons rencontrées ainsi que certains choix réalisés ; ainsi que notre ReadMe, afin d'y indiquer le fonctionnement de notre programme et sa bonne utilisation.
 
-La première chose que nous avons fait lors de cette séance a été de vérifier l'uniformité de chaque code. Nous avons également passé en revu les tests afin de vérifier qu'il testait toutes les méthodes implémentées ainsi que leurs cas limite.
-Ensuite, nous avons fusionner la fin de nos code (les différentes particules), avant de nous charger de l'affichage des frames (le dernier point a traiter pour compléter notre projet).
-Enfin, nous avons complété notre journal de bord, qui retrace les difficultés que nous avons rencontré ainsi que certains choix réalisés; ainsi que notre ReadMe, afin d'y indiquer le fonctionnement de notre programme et sa bonne utilisation.
+Il nous reste quelques bugs à réglé (au niveau de la gestion de nos tests et de leurs présentation ainsi qu'au niveau du changement de projectile notamment). Nous nous sommes donc répartit les derniers ajustements avant de rendre notre projet.
 
 # ??/09/2024
 
