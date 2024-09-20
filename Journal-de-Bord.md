@@ -12,9 +12,9 @@ Durant cette séance, nous avons commencé le projet en créant une classe Vecto
 
 # 13/09/2024
 
-**Où :** dans une salle avec un tableau blanc à la bibliothèque de l'UQAC
-**Temps passé :** de 14h à 17h
-**Résumé :** Séparation des tâches de la phase 1 et séance d'implémentation en équipe
+* **Où :** dans une salle avec un tableau blanc à la bibliothèque de l'UQAC
+* **Temps passé :** de 14h à 17h
+* **Résumé :** Séparation des tâches de la phase 1 et séance d'implémentation en équipe
 
 Durant cette séance, nous nous sommes répartis les tâches de la partie 1 pour augmenter notre efficacité. Voici notre répartition :
 * Lydie : vérification de la classe vecteurs et uniformisationn du code
@@ -27,20 +27,20 @@ Durant cette séance, nous n'avons pas rencontré de problème majeurs. Nous avo
 
 # 18/09/2024
 
-**Où :** Séance de cours + travail en groupe à la fin du cours
-**Temps passé :** de 14h à 17h
-**Résumé :** Fix des bugs et fusion de nos codes
+* **Où :** Séance de cours + travail en groupe à la fin du cours
+* **Temps passé :** de 14h à 17h
+* **Résumé :** Fix des bugs et fusion de nos codes
 
-Nous avons consacré cette séance à finir nos tâches si besoin et à corriger nos bugs. La principale difficulté rencontré a été de gérer l'orientation des axes de notre projet pour le placer à l'endroit voulu (en bas à gauche sur notre fenêtre).
+Nous avons consacré cette séance à finir nos tâches si besoin et à corriger nos bugs. La principale difficulté rencontré a été de gérer l'orientation des axes de notre projet pour le placer à l'endroit voulu (en bas à geuche sur notre fenêtre).
 
 Nous avons également commencé a réaliser les fichiers à donner pour notre rendu.
 
 
 # 20/09/2024
 
-**Où :** dans une salle avec un tableau blanc à la bibliothèque de l'UQAC
-**Temps passé :** de 14h à 17h
-**Résumé :** fin de la phase 1 + rendu
+* **Où :** dans une salle avec un tableau blanc à la bibliothèque de l'UQAC
+* **Temps passé :** de 14h à 17h
+* **Résumé :** fin de la phase 1 + rendu
 
 Cette séance s'est déroulé en 2 grandes étapes :
 * Finir la phase 1
