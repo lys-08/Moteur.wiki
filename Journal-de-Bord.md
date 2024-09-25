@@ -55,7 +55,7 @@ Enfin, nous avons complété notre journal de bord, qui retrace les difficultés
 
 Il nous reste quelques bugs à régler (notamment au niveau de la gestion de nos tests et de leur présentation ainsi qu'au niveau du changement de projectile). Nous nous sommes donc répartis les derniers ajustements avant de rendre notre projet.
 
-# ??/09/2024
+# 24/09/2024
 
 * **Résumé :** Rendu de la phase 1
 
