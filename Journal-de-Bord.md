@@ -59,4 +59,4 @@ Il nous reste quelques bugs à régler (notamment au niveau de la gestion de nos
 
 * **Résumé :** Rendu de la phase 1
 
-Tous les derniers ajustements nécessaires, qui ont été réalisés individuellement, étant finis, nous avons rendu notre projet sur Moodle. Lors de notre prochaine séance, nous discuterons de la marche à suivre pour mener à bien la phase 2.
+Tous les derniers ajustements nécessaires, qui ont été réalisés individuellement, étant finis, nous avons rendu notre projet sur Moodle. Lors de notre prochaine séance, nous discuterons de la marche à suivre pour mener à bien la phase 2. La principale difficulté de cette première phase a été de s'approprier le fonctionnement d'OpenFrameworks, notamment le fait de gérer les repères ainsi que de créer notre HUD.
